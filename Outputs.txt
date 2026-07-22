@@ -1,0 +1,120 @@
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project % npx tsc 
+
+
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project % node dist/01-variables-types.js     
+pi: 3.14159 | score: 10
+{
+  userName: 'Ali',
+  age: 25,
+  isActive: true,
+  empty: null,
+  missing: undefined,
+  anything: 42
+}
+Inferred: Lahore 5
+IDs: 101 ORD-2026-01
+
+
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project % node dist/02-objects.js        
+emp1: { name: 'Sara', age: 28, isManager: false }
+emp2: { name: 'Bilal', address: { city: 'Lahore', country: 'Pakistan' } }
+e1: { name: 'Hina' } | e2: { name: 'Omar', phone: '0300-1234567' }
+e3: { employeeId: 1001, name: 'Zara Khan' }
+{
+  title: 'book1',
+  author: 'greatest man alive',
+  pages: 1400,
+  isbn: 'isbn1'
+} {
+  title: 'book1',
+  author: 'greatest man alive',
+  pages: 1400,
+  read: true,
+  isbn: 'test'
+}
+
+
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project % node dist/03-arrays.js 
+scores: [ 90, 85, 77 ] | names: [ 'Ali', 'Sara', 'Omar' ]
+tasks: [
+  { title: 'Setup project', done: true },
+  { title: 'Write tests', done: false }
+]
+point: [ 10, 20 ] | userRecord: [ 'Ali', 25, true ]
+
+
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project % node dist/04-loops.js 
+for i = 0
+for i = 1
+for i = 2
+for i = 3
+for i = 4
+while n = 0
+while n = 1
+while n = 2
+do-while x = 0
+do-while x = 1
+do-while x = 2
+for-of fruit: apple
+for-of fruit: banana
+for-of fruit: mango
+for-in key: env = dev
+for-in key: debug = true
+for-in key: port = 3000
+T
+y
+p
+e
+S
+c
+r
+i
+p
+t
+5...
+4...
+3...
+2...
+1...
+fruits[0] = apple
+fruits[1] = banana
+fruits[2] = mango
+
+
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project % node dist/05-functions.js
+add(2, 3) = 5
+Hello, Ahmed
+Hello, Dr. Ahmed
+power(4) = 16
+power(2, 3) = 8
+sumAll(1,2,3,4) = 10
+multiply(3,4) = 12
+isEven(6) = true
+doubled: [ 2, 4, 6 ]
+subtract(10, 4) = 6
+formatCurrency(100) = $100.00
+formatCurrency(100, '€') = €100.00
+sumEven(1, 2, 3, 4, 5, 6) = 12
+
+
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project % node dist/06-destructuring-spread.js
+destructured: Ayesha 30
+with rename + default: Karachi Pakistan
+coordinates: 12 45
+first: 10 second: 20 rest: [ 30, 40 ]
+spread object: { theme: 'dark', fontSize: 16 }
+spread array: [ 1, 2, 3, 4, 5 ]
+Lahore
+Pakistan
+firstNum: 5 remaining: [ 10, 15 ]
+
+
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project % node dist/07-object-methods.js      
+Object.keys: [ 'id', 'name', 'price' ]
+Object.values: [ 1, 'Laptop', 1200 ]
+Object.entries -> id: 1
+Object.entries -> name: Laptop
+Object.entries -> price: 1200
+Number of keys in myObject: 3
+Numeric entries in product: []
+ahmadraza@Ahmad-Razas-MacBook-Pro ts-day2-project %  
